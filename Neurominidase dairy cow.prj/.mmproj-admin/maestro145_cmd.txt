@@ -17,5 +17,5 @@ displaypiinteractions display=true displaystacking=true displaycation=true
 displaypiinteractionsmode  mode=ligandreceptor option=all multiple_pairings=false
 piinteractionset2 ((fillres within 5 (ligand)) AND (protein OR nucleic_acids OR water)) AND NOT (ligand)
 piinteractionset1 (ligand)
-clip front=347.009 back=-61.8706 frontsurface=288.785 backsurface=-3.647 leftsurface=-5.2315 rightsurface=287.2 leftslopesurface=0 rightslopesurface=0 frontselect=288.785 backselect=-3.647 boxoffset=0 objects=all
+clip front=1443.74 back=-1158.6 frontsurface=288.785 backsurface=-3.647 leftsurface=-5.2315 rightsurface=287.2 leftslopesurface=0 rightslopesurface=0 frontselect=288.785 backselect=-3.647 boxoffset=0 objects=all
 prefer annotationsvisible=true interactionsvisible=false measurementsvisible=true ribbonsvisible=true surfacesvisible=true
