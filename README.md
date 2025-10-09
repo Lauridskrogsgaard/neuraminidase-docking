@@ -2,7 +2,7 @@ Installation (insert i terminal):
 git clone https://github.com/YOUR-USERNAME/neuraminidase-docking.git
 cd neuraminidase-docking
 Upload changes (insert i terminal):
-Open terminal / PowerShell inside your project folder(for mig er det, men bare højreklik og tryk åben i terminus):
+Open terminal / PowerShell inside your project folder(for mig er det nedenstående, men bare højreklik og tryk åben i terminus):
 cd "C:\Users\lauri\OneDrive - Aalborg Universitet\Skrivebord\neurominidase-docking"
 Check ændringer:
 git status
